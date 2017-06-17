@@ -20,4 +20,6 @@ The list of modules needed, for localizing the system in Drupal are:
 ● Internationalization (i18n)
 ● Variable (required by many of the translation modules)
 ● Localization Update
+
+NOTE : The content is not auto translated. Each translation also goes through workflow. 
 ● Language Icons
