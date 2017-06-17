@@ -2,7 +2,7 @@
 
 The system provides authoring and publishing multilingual content, in the form of
 sub-domains. It provides translation of both, its interfaces and its content.
-**### 1 Interface Translation **:
+### **1 Interface Translation :**
 Translating the interface, translates the miscellaneous text strings used all over the site
 (like the label used on Submit button, etc.). These are the elements which are available in
 core part of the system. The System is able to provide everyone with translated values for
