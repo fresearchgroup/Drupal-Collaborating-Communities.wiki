@@ -1,4 +1,3 @@
-## **User Reputation Component**
 
 The system allows user to earn reputation, by performing activities based
 on certain rules integrated in the system. As user performs certain
