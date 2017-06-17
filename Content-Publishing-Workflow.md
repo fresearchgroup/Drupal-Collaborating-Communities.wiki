@@ -1,7 +1,5 @@
  
 ### **1. Roles :**
- 
-**Terms**
 
 Administrator : An authenticated user, who is given specific permissions for managing and controlling the system. He will be able to see all the communities available in the system and the interaction between the entities of each communities in the system.
 **Anonymous User** : Anonymous user can view content and read discussions about it.
