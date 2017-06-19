@@ -5,3 +5,7 @@ Home
 * [Content Versioning](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Content-Versioning)
 * [User Reputation Model](https://github.com/fresearchgroup/Collaborating-Communities/wiki/User-Reputation-Model)
 * [Content categorization](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Content-Categorization-(Creating-Communities))
+
+Getting Started
+* [Installing our system](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Install-our-system)
+* [Re-create our system](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Re-create-our-system)
