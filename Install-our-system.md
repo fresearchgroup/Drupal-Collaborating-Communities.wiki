@@ -3,6 +3,7 @@ Install drupal . Steps mentioned in [here](https://www.digitalocean.com/communit
 
 **Get our code**
 Clone the repository:
+
 `git clone https://github.com/fresearchgroup/Collaborating-Communities.git`
 
 **Import our Database file**
