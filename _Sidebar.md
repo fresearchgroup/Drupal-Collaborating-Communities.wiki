@@ -9,3 +9,6 @@ Home
 Getting Started
 * [Installing our system](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Install-our-system)
 * [Re-create our system](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Re-create-our-system)
+
+Further Development
+FAQs
