@@ -16,7 +16,7 @@ Getting Started
 
 Further Developments
 * [Existing Bugs](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Existing-Bugs)
-* [Developments](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Further-developments)
+* [Developments to be done](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Further-developments)
 
 
 [FAQs](https://github.com/fresearchgroup/Collaborating-Communities/wiki/FAQs)
