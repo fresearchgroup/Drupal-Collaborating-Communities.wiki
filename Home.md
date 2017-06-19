@@ -2,7 +2,7 @@
        (Designing the National Virtual Library Of India)
 Let's Collaborate !
 The idea of working together to achieve something great. Collaboration has always gathered people together and share ideas and contribute.
-Our System is built by integrating this idea of collaboration where people create , edit , review and publish OERs in the form of audios, videos, images, texts, manuscripts, books, and such other digital artifacts and together they  contribute to the system using Drupal 7.
+Our system is built by integrating this idea of collaboration where people create , edit , review and publish OERs in the form of audios, videos, images, texts, manuscripts, books, and such other digital assets and together they  contribute to our Drupal 7.
  
 Five major components of the system we have developed are :
 1. Content Publishing Workflow (Create, Edit, Review and Publish)
