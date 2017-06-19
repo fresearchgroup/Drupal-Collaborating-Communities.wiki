@@ -1,2 +1,2 @@
-Getting Started : 
-* installation
+[Home](https://github.com/fresearchgroup/Collaborating-Communities/wiki)
+* 
