@@ -9,6 +9,10 @@ Home
 Getting Started
 * [Installing our system](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Install-our-system)
 * [Re-create our system](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Re-create-our-system)
+  * [Content Creation Workflow](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Documentation-for-Content-Creation-Workflow)
+  * [Content Translation](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Translation) 
+  * [Reputation Model](https://github.com/fresearchgroup/Collaborating-Communities/wiki/User-Reputation-Model-Documentation)
+  * [Creating Communities](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Creating-Communities)
 
 Further Developments
 * [Existing Bugs](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Existing-Bugs)
