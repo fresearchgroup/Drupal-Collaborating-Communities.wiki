@@ -1,1 +1,1 @@
-.
+Install drupal . Steps mentioned in [here](https://www.digitalocean.com/community/tutorials/how-to-install-drupal-on-an-ubuntu-14-04-server-with-apache) .
