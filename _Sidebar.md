@@ -18,5 +18,6 @@ Further Developments
 * [Existing Bugs](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Existing-Bugs)
 * [Developments to be done](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Further-developments)
 
+[Solved Bugs](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Solved-Bugs)
 
 [FAQs](https://github.com/fresearchgroup/Collaborating-Communities/wiki/FAQs)
