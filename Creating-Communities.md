@@ -32,6 +32,7 @@ Steps : Go to Configuration >> OG Roles Overview >> Edit group type “Node-Comm
  
 ### **GROUP PERMISSIONS**
 >>>>>>>>screen shots to be added >>>>>>>>>>>>>
+![1](/opt/labuser/Pictures/1.png)
  
 ### **PEOPLE >> PERMISSIONS**
           
