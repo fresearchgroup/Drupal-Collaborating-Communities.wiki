@@ -31,8 +31,6 @@ Go to Manage Fields >> Edit >> “Tags field settings” and select Number of Va
 Steps : Go to Configuration >> OG Roles Overview >> Edit group type “Node-Community” >>  add 3 roles “Community author”, “Community Editor”, “Community Reviewer” 
  
 ### **GROUP PERMISSIONS**
->>>>>>>>screen shots to be added >>>>>>>>>>>>>
-![1](/opt/labuser/Pictures/1.png)
  
 ### **PEOPLE >> PERMISSIONS**
           
