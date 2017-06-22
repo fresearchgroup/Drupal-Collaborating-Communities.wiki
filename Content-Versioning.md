@@ -1,1 +1,1 @@
-.
+**Content Versioning** is a system that tracks and provides control over changes to the content. It provides the flexibility to the contributors for working collaboratively on editing the document.The system stores all the versions of the content revision. Whenever editor makes changes in the content and saves it, the content is stored with system generated version number, along with date and time stamp. Editor can refer version control for the reference of content editing history. The editing may be in content,tags, and /or its moderation state , etc.
