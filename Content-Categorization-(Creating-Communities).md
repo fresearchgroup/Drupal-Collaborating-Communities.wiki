@@ -10,4 +10,4 @@
   * reviewer
   * (admin - reviewer)
 * Leave community option is given to all members.
-* User may have different roles in different groups.
+* User may have different roles in different communities.
