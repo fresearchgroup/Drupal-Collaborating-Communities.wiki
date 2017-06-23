@@ -8,4 +8,9 @@ Clone the repository:
 
 **Import our Database file**
 Drupal stores its configuration info in the database. There is a SQL file with every release (none yet), import it to your drupal database.
+Create a database for drupal. For a MySql database import the sql file with the following command or use phpMyAdmin.
+
+`cd [drupal root]`
+
+`mysql -u [sql_username] -p [drupal database name] < /path/to/file/database.sql`
   
