@@ -2,7 +2,9 @@ Install drupal . Steps mentioned in [here](https://www.digitalocean.com/communit
 
 
 **Get our code**
-Clone the repository in the server root directory:
+Clone the repository in the server root directory.
+
+For **LAMP** server:
 
 `cd /var/www/html/[drupal site name]`
 
