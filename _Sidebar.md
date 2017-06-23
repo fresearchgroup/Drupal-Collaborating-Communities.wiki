@@ -13,6 +13,9 @@ Getting Started
   * [Content Translation](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Translation) 
   * [Reputation Model](https://github.com/fresearchgroup/Collaborating-Communities/wiki/User-Reputation-Model-Documentation)
   * [Creating Communities](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Creating-Communities)
+  * [Apache Solr Search](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Apache-Solr-Search)
+  * [User Quiz Model](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Quiz-System)
+  * [Tagging Feature](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Auto-Tagging)
 
 Further Developments
 * [Existing Bugs](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Existing-Bugs)
