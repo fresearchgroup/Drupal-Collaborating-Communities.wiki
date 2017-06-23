@@ -33,7 +33,7 @@
  
    `sudo nano /etc/php/7.0/cli/php.ini`
  
-   **Description: **
+   **Description**:
    Updated max_input_vars to 3000. It had a default value of 1000. This var limits the count of input variables in a form to protect the server from a DOS attack for example. My drupal setup had surpassed this limit hence increasing  the limit to 3000 solved the problem.
    
    One problem i faced was to locate the correct php.ini file for my apache server and these links will help someone facing the issue. 
