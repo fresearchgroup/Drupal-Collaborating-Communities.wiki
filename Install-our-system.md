@@ -2,9 +2,12 @@ Install drupal . Steps mentioned in [here](https://www.digitalocean.com/communit
 
 
 **Get our code**
-Clone the repository:
+Clone the repository in the server root directory:
+
+`cd /var/www/html/[drupal site name]`
 
 `git clone https://github.com/fresearchgroup/Collaborating-Communities.git`
+
 
 **Import our Database file**
 Drupal stores its configuration info in the database. There is a SQL file with every release (none yet), import it to your drupal database.
