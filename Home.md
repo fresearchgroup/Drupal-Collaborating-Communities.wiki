@@ -2,14 +2,15 @@
        (Designing the National Virtual Library Of India)
 Let's Collaborate !
 The idea of working together to achieve something great. Collaboration has always gathered people together and share ideas and contribute.
-Our system is built by integrating this idea of collaboration where people create , edit , review and publish OERs in the form of audios, videos, images, texts, manuscripts, books, and such other digital assets and together they  contribute to our Drupal 7.
+Our system is built by integrating the idea of collaboration where people create , edit , review and publish OERs in the form of audios, videos, images, texts, manuscripts, books and other digital assets and together they  contribute to our system.
  
-Five major components of the system we have developed are :
+Major components of the system we have developed are :
 1. Content Publishing Workflow (Create, Edit, Review and Publish)
 2. Localization support for Indian languages (Content Translation)
 3. User Reputation Model (Points based Model)
 4. Content versioning (Stores Revision of Content)
-5. Content Categorization ( Create Communities of Content )
+5. Content Categorization ( Creating Communities )
 6. Search
- 
-We have a long way to go and we keep searching for developers and testers . Every contribution is of immense value. We plan on adding components like recommendation system , etc and integrating drupal with DSpace. 
+7. Tagging
+
+Our aim is to deal with the content and use Drupal, a Content Management Framework (CMF) Platform for implementing the System. All the Published content is stored in Dspace, an open access repository for managing very large content.
