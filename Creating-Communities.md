@@ -62,10 +62,6 @@ Go to OG settings >> select “administrator member” from “Group Manager Def
 Steps : Go to People >> Permissions  and give the “Community Article” permissions according to user need.
  
  
- 
- 
- 
- 
 ### **ORGANIC GROUPS LAYOUT**
  
 **Module** : Panels, page manager
@@ -78,8 +74,6 @@ Enable panels, page manager and view content panes module
 * Go to structure >> Pages >> Enable page_manager node view option and edit
 * Add a new variant and select both selection rules and contexts option and create variant
 * Select “OG: Node is an OG group” option 
-* Under relationship Select “OG group from node” and add the relation (check this!!!!!! )
-* Under relationship Select “Book Parent" and add the relation (check this!! )
 * Choose the Flexible Builder Layout >> Continue
 * Select "Disable Drupal blocks/regions” option (if sidebars are needed do not disable this)
 * Hit create variant
