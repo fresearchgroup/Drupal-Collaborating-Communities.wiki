@@ -1,4 +1,4 @@
-Following **modules** are used for implementing the Workflow in the system
+Following **modules** used for implementing the Workflow in the system
 are-
 **Workbench​** – ​ Workbench is a module for implementing the workflow in the system. It
 provides the core functionality to the additional workbench modules. So the system just
