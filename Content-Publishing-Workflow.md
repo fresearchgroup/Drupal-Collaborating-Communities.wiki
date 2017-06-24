@@ -1,6 +1,4 @@
 
-### **Content Publishing**
-
 The idea is to create a workflow where content is shared between users to collaborate. The users contribute on the same content, either synchronously or in frequent asynchronous interactions.
 
 Roles in the Workflow are : 
