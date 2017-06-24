@@ -1,6 +1,6 @@
  
-**CREATING CONTENT TYPES FOR COMMUNITIES**
- 
+### **CREATING CONTENT TYPES FOR COMMUNITIES**
+
 **Modules** : For organic group : organic group, entity api module
      For tagging : mltag and porter stemmer module
  
@@ -25,13 +25,17 @@ Go to Manage Fields >> Edit >> “Tags field settings” and select Number of Va
  
  
  
-**GROUP SPECIFIC ROLES**
+### **GROUP SPECIFIC ROLES**
  
 Steps : Go to Configuration >> OG Roles Overview >> Edit group type “Node-Community” >>  add 3 roles “Community author”, “Community Editor”, “Community Reviewer” 
  
-**GROUP PERMISSIONS**
+### **GROUP PERMISSIONS**
+
+
+>>>>>>>>>Images to be added >>>>>>>>>
+
  
-**PEOPLE >> PERMISSIONS**
+### **PEOPLE >> PERMISSIONS**
           
  
 
@@ -39,7 +43,7 @@ Steps : Go to Configuration >> OG Roles Overview >> Edit group type “Node-Comm
  
  
  
-**ORGANIC GROUP VIEWS**
+### **ORGANIC GROUP VIEWS**
  
 **Modules** : chaos tools, views
  
@@ -53,7 +57,7 @@ The membership request can be approved by ‘community admin’ by going to that
 **Assigning role by default to the creator the group:**
 Go to OG settings >> select “administrator member” from “Group Manager Default Roles” 
  
-**ALLOW GROUP MEMBER TO POST CONTENT**
+### **ALLOW GROUP MEMBER TO POST CONTENT**
  
 Steps : Go to People >> Permissions  and give the “Community Article” permissions according to user need.
  
@@ -62,7 +66,7 @@ Steps : Go to People >> Permissions  and give the “Community Article” permis
  
  
  
-**ORGANIC GROUPS LAYOUT**
+### **ORGANIC GROUPS LAYOUT**
  
 **Module** : Panels, page manager
  
@@ -96,7 +100,7 @@ Enable panels, page manager and view content panes module
  
  
  
-**GIVING ACCESS PERMISSIONS TO COMMUNITIES**
+### **GIVING ACCESS PERMISSIONS TO COMMUNITIES**
  
 **Module** : Organic groups access control
  
