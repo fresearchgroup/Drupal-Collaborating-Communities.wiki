@@ -1,6 +1,6 @@
-Following **modules** used for implementing the Workflow in the system
-are-
-**Workbench​** – ​ Workbench is a module for implementing the workflow in the system. It
+Following modules are used for implementing workflow in the system :
+
+**1. Workbench​** – ​ Workbench is a module for implementing the workflow in the system. It
 provides the core functionality to the additional workbench modules. So the system just
 requires to install the module.
 Workbench gives us three important solutions:
@@ -19,7 +19,7 @@ Step 1: Goto Structure -> Content type -> Articles
 Step 2: Select “Publishing options” -> Enable Create new revision -> Enable Moderation
 of revision
 
-**Workbench Access** – ​ This module provides access right to the user for accessing the
+**2. Workbench Access** – ​ This module provides access right to the user for accessing the
 workflow. This module is require by Workbench module for implementing the access
 rights. ​ When creating and editing content, users will be asked to place the content in an
 editorial section. Other users within that section or its parents will be able to edit thecontent. A user may be granted editorial rights to a section specific to his account or by
@@ -43,7 +43,8 @@ In Enable the Content type on which the content is going to work – select “A
 Step 3​ : Select the “Role” tab at Workbench Access
 Create – add Author, Editor and Reviewer roles to the create section.
 Publish – add Reviewer role to the publish section.
-Workbench Moderation​ : This module is use for adding states and transtions for
+
+**3. Workbench Moderation**​ : This module is use for adding states and transtions for
 implementing the workflow. ​ It adds arbitrary moderation states between node "creation"
 and "published" node states, and affects the behavior of node revisions when nodes are
 published. Moderation states are tracked per-revision; rather than moderating nodes, so it
