@@ -1,3 +1,4 @@
-* Recommendation system 
+* Recommendation System 
 * Integrating DSpace
-* Replicate similar system in drupal 8
+* Individual Reputation Model for Communities
+* Replicate similar system in Drupal 8
