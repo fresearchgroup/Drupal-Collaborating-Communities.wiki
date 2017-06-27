@@ -12,5 +12,6 @@ Major components of the system we have developed are :
 5. Content Categorization ( Creating Communities )
 6. Search
 7. Tagging
+8. Quiz
 
 Our aim is to deal with the content and use Drupal, a Content Management Framework (CMF) Platform for implementing the System. All the Published content is stored in Dspace, an open access repository for managing very large content.
