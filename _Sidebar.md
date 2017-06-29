@@ -14,6 +14,7 @@ Getting Started
 * [Re-create our system](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Re-create-our-system)
   * [Content Creation Workflow](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Documentation-for-Content-Creation-Workflow)
   * [Content Translation](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Translation) 
+  * [Content versioning](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Content-versioning-doc)
   * [Reputation Model](https://github.com/fresearchgroup/Collaborating-Communities/wiki/User-Reputation-Model-Documentation)
   * [Creating Communities](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Creating-Communities)
   * [Apache Solr Search](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Apache-Solr-Search)
