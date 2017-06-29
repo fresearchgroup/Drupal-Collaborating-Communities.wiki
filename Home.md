@@ -8,8 +8,8 @@ Major components of the system we have developed are :
 1. Content Publishing Workflow (Create, Edit, Review and Publish)
 2. Localization support for Indian languages (Content Translation)
 3. User Reputation Model (Points based Model)
-     a) Quiz
-     b) Voting
+     * Quiz
+     * Voting
 4. Content versioning (Stores Revision of Content)
 5. Content Categorization ( Creating Communities )
 6. Search
