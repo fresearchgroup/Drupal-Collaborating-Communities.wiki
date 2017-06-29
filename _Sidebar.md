@@ -7,7 +7,6 @@ Home
 * [Content categorization](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Content-Categorization-(Creating-Communities))
 * [Search](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Apache-Search)
 * [Tagging](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Tagging)
-* [Quiz](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Quiz)
 
 Getting Started
 * [Installing our system](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Install-our-system)
