@@ -1,4 +1,12 @@
-Modules used for implementing the translation are : 
+The list of modules needed, for localizing the system in Drupal are:
+* Locale (included in core)
+* Entity Translation
+* Title (to translate the node titles)
+* Entity (required by Title)
+* Internationalization (i18n)
+* Variable (required by many of the translation modules)
+* Localization Update
+* Language Icons
 
 **1. Locale :**  This module helps us to localize and enable,  Multi-Lingual Content  in the system. Using this module translation can take place local to the system without any of internet. The site interface can be displayed in different languages, as well as nodes can have languages assigned.
 
