@@ -2,13 +2,3 @@
 
 Drupal creates a new revision every time a node is updated. All revisions are maintained in the system in the form of logs. By default, it allows any authenticated user to publish any of the revisions maintained. Workflow mechanism described in one of the previous section, has a tight integration mechanism to the roles of the users. Thus, only preliveged users are able to revert a submission to any previous revisions. Fine grained control has been achieved by installing a Diff module. This module allows the user to see the differences between any two revisions.
 
-
-***
-
-**How to enable Content Versioning?** 
-
-* Go to structure >> content types >> edit >> publishing options and check the box 'Create a new revision' in the node editing form
-
-**How to compare differences between revisions?**
-
-* Install and enable 'Diff' module. A 'compare' tab on the revisions page will be visible to make comparisons
