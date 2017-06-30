@@ -6,6 +6,7 @@ Home
 * [User Reputation Model](https://github.com/fresearchgroup/Collaborating-Communities/wiki/User-Reputation-Model)
 * [Content categorization](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Content-Categorization-(Creating-Communities))
 * [Search and tagging](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Apache-Search)
+
 Getting Started
 * [Installing our system](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Install-our-system)
 * [Re-create our system](https://github.com/fresearchgroup/Collaborating-Communities/wiki/Re-create-our-system)
