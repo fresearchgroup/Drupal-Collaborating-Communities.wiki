@@ -48,8 +48,7 @@ Steps : Go to Configuration >> OG Roles Overview >> Edit group type “Node-Comm
  
 **Modules** : chaos tools, views
  
-Creating a view page for the members of a particular community
-Steps: Go to views >> og members >> edit >> title = “Recent Members of %1”
+**Creating a view page for the members of a particular community** : Steps: Go to views >> og members >> edit >> title = “Recent Members of %1”
  
 **To become a member of any community:**
 Login as an anonymous user and click on “Request group membership” option 
