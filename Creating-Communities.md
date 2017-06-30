@@ -1,8 +1,9 @@
  
 ### **CREATING CONTENT TYPES FOR COMMUNITIES**
 
-**Modules** : For organic group : organic group, entity api module
-     For tagging : mltag and porter stemmer module
+**Modules**
+* For organic group : organic group, entity api module
+* For tagging : mltag and porter stemmer module
  
 1. Create a content type for community
 * Steps : Go to Structure >> create content type and name it as “Community” 
