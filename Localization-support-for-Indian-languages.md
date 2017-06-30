@@ -14,4 +14,4 @@ users to translate any published content and store that translated version in th
 revision in the system. User can select any of the sub domains for viewing its respective
 translation for any content.
 
-**NOTE** : The content is not auto-translated. Each translation has to be written manually and has to go through workflow and 
+**NOTE** : The content is not auto-translated. Each translation has to be written manually and has to go through workflow.
