@@ -39,4 +39,23 @@
    * [Path to correct php.ini file](https://askubuntu.com/questions/356968/find-the-correct-php-ini-file)
    * [Function to echo correct php.ini file that is loaded](http://php.net/manual/en/function.php-ini-loaded-file.php)
 
+6. MLTag Error:
+ 
+   * PDOException: SQLSTATE[42000]: Syntax error or access violation: 1171 All parts of a PRIMARY KEY must be NOT NULL;
+ 
+   Solution:
+    Apply patch from https://www.drupal.org/node/2840153 
+    This error is for Mysql 5.7 were a not null has to be specified at the time of creation of the table.
+ 
+   * Notice: Undefined index: in mltag_form_alter() (line 183 of mltag.module)
+ 
+     Solution: Enable Translation for Tag field.
 
+   * Undeclared function porterstemmer_stem in mltag.module
+ 
+     Solution: 
+     include the line below as the first line,
+     
+     Module_load_include ('inc', 'porterstemmer', 'includes/standard-stemmer');
+ 
+     in the sites/all/modules/mltag/includes/stopwords.inc function sentenceRemoveStopwords($sentences).
