@@ -43,9 +43,9 @@
  
    * PDOException: SQLSTATE[42000]: Syntax error or access violation: 1171 All parts of a PRIMARY KEY must be NOT NULL;
  
-   Solution:
-    Apply patch from https://www.drupal.org/node/2840153 
-    This error is for Mysql 5.7 were a not null has to be specified at the time of creation of the table.
+     Solution:
+      Apply patch from https://www.drupal.org/node/2840153. 
+      This error is for Mysql 5.7 were a not null has to be specified at the time of creation of the table.
  
    * Notice: Undefined index: in mltag_form_alter() (line 183 of mltag.module)
  
